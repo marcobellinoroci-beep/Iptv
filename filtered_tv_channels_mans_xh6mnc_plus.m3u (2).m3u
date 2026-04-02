@@ -1,0 +1,215 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="---- Italia SD ----" tvg-logo="http://picon.koolmedia.live/images/sceglicanale.jpg" group-title="SD (Connessioni Lente)",---- Italia SD ----
+http://ssd3.italia-90.com:8080/images/scegliuncanale.mp4
+#EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_D49_1450_13E_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Rai 1 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/78457
+#EXTINF:-1 tvg-id="Rai2.it" tvg-name="Rai 2 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_D4A_1450_13E_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Rai 2 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/78479
+#EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_D4B_1450_13E_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Rai 3 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/78475
+#EXTINF:-1 tvg-id="Rete4.it" tvg-name="Rete 4 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_7B_4B0_110_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Rete 4 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/78459
+#EXTINF:-1 tvg-id="Canale5.it" tvg-name="Canale 5 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_7A_4B0_110_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Canale 5 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/78515
+#EXTINF:-1 tvg-id="Italia1.it" tvg-name="Italia 1 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_79_4B0_110_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Italia 1 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/78504
+#EXTINF:-1 tvg-id="La7.it" tvg-name="La7 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_4F_1770_110_820000_0_0_0.png" group-title="SD (Connessioni Lente)",La7 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348891
+#EXTINF:-1 tvg-id="Nove.it" tvg-name="Discovery Nove SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_1_7918_217C_EEEE0000_0_0_0.png" group-title="SD (Connessioni Lente)",Discovery Nove SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348889
+#EXTINF:-1 tvg-id="Rai4.it" tvg-name="Rai 4 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_D4D_1450_13E_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Rai 4 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348888
+#EXTINF:-1 tvg-id="Rai5.it" tvg-name="Rai 5 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_4534_30D4_13E_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Rai 5 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348887
+#EXTINF:-1 tvg-id="RaiPremium.it" tvg-name="Rai Premium SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_4535_30D4_13E_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Rai Premium SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/276444
+#EXTINF:-1 tvg-id="" tvg-name="---- Cinema SD ----" tvg-logo="http://picon.koolmedia.live/images/sceglicanale.jpg" group-title="SD (Connessioni Lente)",---- Cinema SD ----
+http://ssd3.italia-90.com:8080/images/scegliuncanale.mp4
+#EXTINF:-1 tvg-id="SkyCinemaUno.it" tvg-name="Sky Cinema Uno SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_106A_1838_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Uno SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/217
+#EXTINF:-1 tvg-id="SkyCinemaDue.it" tvg-name="Sky Cinema Due SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_DEC_15E0_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Due SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/134148
+#EXTINF:-1 tvg-id="SkyCinemaCollection.it" tvg-name="Sky Cinema Collection SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_106C_14B4_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Collection SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/203
+#EXTINF:-1 tvg-id="SkyCinemaFamily.it" tvg-name="Sky Cinema Family SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1C57_206C_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Family SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/239190
+#EXTINF:-1 tvg-id="SkyCinemaAction.it" tvg-name="Sky Cinema Action SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_106E_1644_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Action SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/198
+#EXTINF:-1 tvg-id="SkyCinemaSuspense.it" tvg-name="Sky Cinema Suspense SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2B27_1900_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Suspense SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/276443
+#EXTINF:-1 tvg-id="SkyCinemaRomance.it" tvg-name="Sky Cinema Romance SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1C3F_206C_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Romance SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/239189
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it" tvg-name="Sky Cinema Drama SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1E59_189C_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Drama SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/239191
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it" tvg-name="Sky Cinema Comedy SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2B16_1644_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Comedy SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/212
+#EXTINF:-1 tvg-id="SkyCinemaUnoPlus24.it" tvg-name="Sky Cinema Uno +24 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1C38_206C_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Uno +24 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/223
+#EXTINF:-1 tvg-id="SkyCinemaDue+24.it" tvg-name="Sky Cinema Due +24 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1E63_189C_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Cinema Due +24 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/134147
+#EXTINF:-1 tvg-id="Twentyseven.it" tvg-name="Mediaset Twentyseven SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Twentyseven_logo.svg/640px-Twentyseven_logo.svg.png" group-title="SD (Connessioni Lente)",Mediaset Twentyseven SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348892
+#EXTINF:-1 tvg-id="" tvg-name="---- Intrattenimento SD ----" tvg-logo="http://picon.koolmedia.live/images/sceglicanale.jpg" group-title="SD (Connessioni Lente)",---- Intrattenimento SD ----
+http://ssd3.italia-90.com:8080/images/scegliuncanale.mp4
+#EXTINF:-1 tvg-id="SkyUno.it" tvg-name="Sky Uno SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2505_1838_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Uno SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/233
+#EXTINF:-1 tvg-id="SkyUnoPlus1.it" tvg-name="Sky Uno Plus SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_37BA_14B4_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Uno Plus SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/689062
+#EXTINF:-1 tvg-id="SkyAtlantic.it" tvg-name="Sky Atlantic SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_3792_1838_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Atlantic SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/228
+#EXTINF:-1 tvg-id="SkyCollection.it" tvg-name="Sky Collection SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7b/Sky_Collection_%282025%29.png" group-title="SD (Connessioni Lente)",Sky Collection SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/684843
+#EXTINF:-1 tvg-id="SkySerie.it" tvg-name="Sky Serie SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2DA4_2260_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Serie SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348418
+#EXTINF:-1 tvg-id="SkyInvestigation.it" tvg-name="Sky Investigation SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2DA6_2260_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Investigation SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348431
+#EXTINF:-1 tvg-id="CrimeInvestigation.it" tvg-name="Sky Crime SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1020_14B4_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Crime SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/134159
+#EXTINF:-1 tvg-id="GamberoRosso.it" tvg-name="Gambero Rosso SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2FC4_1900_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Gambero Rosso SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348398
+#EXTINF:-1 tvg-id="20Mediaset.it" tvg-name="Mediaset Canale 20 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_78_4B0_110_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Mediaset Canale 20 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348896
+#EXTINF:-1 tvg-id="Cielo.it" tvg-name="Cielo SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1018_1A90_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Cielo SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348895
+#EXTINF:-1 tvg-id="RealTime.it" tvg-name="Discovery Real Time SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2CF3_1AF4_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Discovery Real Time SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348894
+#EXTINF:-1 tvg-id="" tvg-name="---- Sport SD ----" tvg-logo="http://picon.koolmedia.live/images/sceglicanale.jpg" group-title="SD (Connessioni Lente)",---- Sport SD ----
+http://ssd3.italia-90.com:8080/images/scegliuncanale.mp4
+#EXTINF:-1 tvg-id="SkySportBar1.it" tvg-name="Dazn Sport Serie A 1 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn Sport Serie A 1 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/229975
+#EXTINF:-1 tvg-id="SkySportBar2.it" tvg-name="Dazn Sport Serie A 2 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn Sport Serie A 2 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/229972
+#EXTINF:-1 tvg-id="SkySportBar1.it" tvg-name="Dazn Sport Serie A 3 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn Sport Serie A 3 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/454104
+#EXTINF:-1 tvg-id="SkySportBar1.it" tvg-name="Dazn Sport Serie A 4 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn Sport Serie A 4 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/454105
+#EXTINF:-1 tvg-id="SkySport24.it" tvg-name="Sky Sport 24 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2B1B_1644_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Sport 24 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/186
+#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="Sky Sport Uno SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2B0F_1838_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Sport Uno SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/189
+#EXTINF:-1 tvg-id="SkySportCalcio.it" tvg-name="Sky Sport Calcio SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1C29_1838_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Sport Calcio SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/166
+#EXTINF:-1 tvg-id="" tvg-name="Sky Sport Legend SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Legend_-_Logo_2025.svg/512px-Sky_Sport_Legend_-_Logo_2025.svg.png" group-title="SD (Connessioni Lente)",Sky Sport Legend SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/670921
+#EXTINF:-1 tvg-id="" tvg-name="Sky Sport Mix SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sky_Sport_Mix_Logo_2022.svg/512px-Sky_Sport_Mix_Logo_2022.svg.png" group-title="SD (Connessioni Lente)",Sky Sport Mix SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/670927
+#EXTINF:-1 tvg-id="SkySportMax.it" tvg-name="Sky Sport Max SD" tvg-logo="http://picon.koolmedia.live/images/sky-sport-max-it.png" group-title="SD (Connessioni Lente)",Sky Sport Max SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/427502
+#EXTINF:-1 tvg-id="SkySportArena.it" tvg-name="Sky Sport Arena SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2B10_1900_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Sport Arena SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/134138
+#EXTINF:-1 tvg-id="SkySportTennis.it" tvg-name="Sky Sport Tennis SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_DE7_15E0_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Sport Tennis SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/174
+#EXTINF:-1 tvg-id="SkySportAction.it" tvg-name="Sky Sport Golf SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1E58_2198_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Sport Golf SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/239186
+#EXTINF:-1 tvg-id="SkySportF1.it" tvg-name="Sky Sport F1 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2506_170C_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Sport F1 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/180
+#EXTINF:-1 tvg-id="SkySportMotoGP.it" tvg-name="Sky Sport MotoGP SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_250B_170C_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Sport MotoGP SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348495
+#EXTINF:-1 tvg-id="SkySportNBA.it" tvg-name="Sky Sport Basket SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1E54_15E0_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Sport Basket SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348036
+#EXTINF:-1 tvg-id="ClassHorse.it" tvg-name="Horse TV SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_422E_2F44_13E_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Horse TV SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/134158
+#EXTINF:-1 tvg-id="" tvg-name="---- Calcio SD ----" tvg-logo="http://picon.koolmedia.live/images/sceglicanale.jpg" group-title="SD (Connessioni Lente)",---- Calcio SD ----
+http://ssd3.italia-90.com:8080/images/scegliuncanale.mp4
+#EXTINF:-1 tvg-id="SkySport251.it" tvg-name="Sky Calcio 1 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_F4D_2198_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Calcio 1 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348087
+#EXTINF:-1 tvg-id="SkySport252.it" tvg-name="Sky Calcio 2 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_F6F_1900_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Calcio 2 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348084
+#EXTINF:-1 tvg-id="SkySport253.it" tvg-name="Sky Calcio 3 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1089_2008_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Calcio 3 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348081
+#EXTINF:-1 tvg-id="SkySport254.it" tvg-name="Sky Calcio 4 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_108A_2008_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Calcio 4 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348078
+#EXTINF:-1 tvg-id="SkySport255.it" tvg-name="Sky Calcio 5 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_F46_2198_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Calcio 5 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348075
+#EXTINF:-1 tvg-id="" tvg-name="---- Dazn SD ----" tvg-logo="http://picon.koolmedia.live/images/sceglicanale.jpg" group-title="SD (Connessioni Lente)",---- Dazn SD ----
+http://ssd3.italia-90.com:8080/images/scegliuncanale.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Vetrina Dazn Skynet" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_13.png" group-title="SD (Connessioni Lente)",Vetrina Dazn Skynet
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348904
+#EXTINF:-1 tvg-id="" tvg-name="Dazn Diretta Goal Serie A SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_11.png" group-title="SD (Connessioni Lente)",Dazn Diretta Goal Serie A SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253401
+#EXTINF:-1 tvg-id="" tvg-name="Dazn Diretta Goal Serie B SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_12.png" group-title="SD (Connessioni Lente)",Dazn Diretta Goal Serie B SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253379
+#EXTINF:-1 tvg-id="" tvg-name="Diretta Goal Europa League SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_15.png" group-title="SD (Connessioni Lente)",Diretta Goal Europa League SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253403
+#EXTINF:-1 tvg-id="DAZNCHANNEL.it" tvg-name="Dazn Channel SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn Channel SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/134161
+#EXTINF:-1 tvg-id="" tvg-name="Dazn Rally TV SD" tvg-logo="" group-title="SD (Connessioni Lente)",Dazn Rally TV SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/693913
+#EXTINF:-1 tvg-id="" tvg-name="Zona Dazn Serie A 1 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Zona Dazn Serie A 1 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/416615
+#EXTINF:-1 tvg-id="" tvg-name="Zona Dazn Serie A 2 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Zona Dazn Serie A 2 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/416614
+#EXTINF:-1 tvg-id="" tvg-name="Zona Dazn Serie A 3 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Zona Dazn Serie A 3 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/416613
+#EXTINF:-1 tvg-id="DAZN1.it" tvg-name="Dazn 1 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 1 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253399
+#EXTINF:-1 tvg-id="DAZN2.it" tvg-name="Dazn 2 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 2 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253397
+#EXTINF:-1 tvg-id="DAZN3.it" tvg-name="Dazn 3 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 3 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253395
+#EXTINF:-1 tvg-id="DAZN4.it" tvg-name="Dazn 4 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 4 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253393
+#EXTINF:-1 tvg-id="DAZN5.it" tvg-name="Dazn 5 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 5 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253391
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 6 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 6 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253389
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 7 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 7 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253387
+#EXTINF:-1 tvg-id="DAZN8.it" tvg-name="Dazn 8 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 8 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253385
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 9 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 9 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253383
+#EXTINF:-1 tvg-id="DAZN10.it" tvg-name="Dazn 10 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 10 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/253381
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 11 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 11 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/294371
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 12 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 12 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/294369
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 13 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 13 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/294366
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 14 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 14 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/294363
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 15 SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_0_0_0_0_0_0_9.png" group-title="SD (Connessioni Lente)",Dazn 15 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/294360
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 16 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn 16 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/432280
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 17 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn 17 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/432277
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 18 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn 18 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/432274
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 19 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn 19 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/432271
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 20 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn 20 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/432268
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 21 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn 21 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/465994
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 22 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn 22 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/465993
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 23 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn 23 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/465992
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 24 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn 24 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/465991
+#EXTINF:-1 tvg-id="" tvg-name="Dazn 25 SD" tvg-logo="http://picon.koolmedia.live/images/9b83d052aa497851a3e55bbd2bedf35d.png" group-title="SD (Connessioni Lente)",Dazn 25 SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/465990
+#EXTINF:-1 tvg-id="" tvg-name="---- Doc e lifestyle SD ----" tvg-logo="http://picon.koolmedia.live/images/sceglicanale.jpg" group-title="SD (Connessioni Lente)",---- Doc e lifestyle SD ----
+http://ssd3.italia-90.com:8080/images/scegliuncanale.mp4
+#EXTINF:-1 tvg-id="SkyArte.it" tvg-name="Sky Arte SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2B42_1900_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Arte SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348409
+#EXTINF:-1 tvg-id="SkyDocumentaries.it" tvg-name="Sky Documentaries SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2DB1_2260_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Documentaries SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348406
+#EXTINF:-1 tvg-id="SkyNature.it" tvg-name="Sky Nature SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_2DAF_2260_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Sky Nature SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348422
+#EXTINF:-1 tvg-id="Discovery.it" tvg-name="Discovery Channel SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_1015_14B4_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Discovery Channel SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348910
+#EXTINF:-1 tvg-id="" tvg-name="Sky Adventure SD" tvg-logo="https://static.skyassets.com/contentstack/assets/bltdc2476c7b6b194dd/blt91a8ae3a1a197558/685a9ad350cb31e630b8ef05/Immagine1_sky_adv.png?downsize=640:*&output-format=jpg" group-title="SD (Connessioni Lente)",Sky Adventure SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/670924
+#EXTINF:-1 tvg-id="" tvg-name="---- Ragazzi SD ----" tvg-logo="http://picon.koolmedia.live/images/sceglicanale.jpg" group-title="SD (Connessioni Lente)",---- Ragazzi SD ----
+http://ssd3.italia-90.com:8080/images/scegliuncanale.mp4
+#EXTINF:-1 tvg-id="DeAKids.it" tvg-name="Dea Kids SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_2CC4_19C8_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Dea Kids SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348911
+#EXTINF:-1 tvg-id="NickJr.it" tvg-name="Nick Jr SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_590_1A2C_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Nick Jr SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/276445
+#EXTINF:-1 tvg-id="Nickelodeon.it" tvg-name="Nickelodeon SD" tvg-logo="http://picon.koolmedia.live/images/1_0_1_2C38_1644_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Nickelodeon SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/239193
+#EXTINF:-1 tvg-id="CartoonNetwork.it" tvg-name="Cartoon Network SD" tvg-logo="http://picon.koolmedia.live/images/1_0_19_37B2_14B4_FBFF_820000_0_0_0.png" group-title="SD (Connessioni Lente)",Cartoon Network SD
+http://gadzze.stkyn.com:80/mans_xh6mnc/cwkcvhew/348912
